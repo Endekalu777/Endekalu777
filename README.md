@@ -3,7 +3,16 @@
 
 - 📫 How to reach me **Endekalusimonh@gmail.com**
 
-- ⚡ Fun fact **I am always 23 years old.**
+## About Me
+
+I am a Machine Learning Engineer with a background in Electrical 
+Engineering and a specialization in Computer Engineering. My interests 
+include software systems engineering, machine learning, backend 
+development, and data engineering.
+
+I enjoy building data-driven software applications and exploring 
+how machine learning can be integrated into reliable, maintainable, 
+and scalable software systems.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
