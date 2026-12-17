@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Endekalu Simon Haile</h1>
 <h3 align="center">I’m interested in Data science, Machine learning and AI using PYTHON</h3>
 
-- 📫 How to reach me **Endekalu.simon.haile@gmail.com**
+- 📫 How to reach me **Endekalusimonh@gmail.com**
 
 - ⚡ Fun fact **I am always 23 years old.**
 
